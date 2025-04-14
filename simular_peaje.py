@@ -6,6 +6,8 @@ import seaborn as sns
 import random
 
 
+import utils.transport
+import utils.session
 # funcion para generar tiempo de llegada
 def generar_tiempoLL(lambd):
     return np.random.exponential(1 / lambd)
